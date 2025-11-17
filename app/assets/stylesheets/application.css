@@ -8,3 +8,19 @@
  *
  * Consider organizing styles into separate files for maintainability.
  */
+
+ body {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+ }
+
+ .question {
+    /* color: red; */
+ }
+
+ .answer {
+    /* color: blue; */
+ }
+
+ .answer, .question {
+    border-color: grey;
+ }
